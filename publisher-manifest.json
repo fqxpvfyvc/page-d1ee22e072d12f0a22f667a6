@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "e3793fcb955816ae11807519",
+  "owner": "fqxpvfyvc",
+  "repo": "page-d1ee22e072d12f0a22f667a6",
+  "title": "44F网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d1ee22e072d12f0a22f667a6",
+      "a": "44F网络",
+      "b": "",
+      "entity": "44F网络",
+      "brand": "44F网络",
+      "separator": "",
+      "path": "index.html",
+      "hash": "e69454809839719416d700edb1a4659bf08a53c57fa3bf02e0913d26155b7a19",
+      "content": {
+        "keyword1": "44F网络",
+        "keyword2": "",
+        "primary_entity": "44F网络",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "44F网络提供机场订阅与VPN梯子配置指引，按步骤说明套餐选择、客户端导入和网络加速连接，便于在官网完成订阅与客户端下载对照。",
+          "AI_DESCRIPTION": "44F网络提供机场订阅与VPN梯子配置指引，按步骤说明套餐选择、客户端导入和网络加速连接，便于在官网完成订阅与客户端下载对照。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>:root{--bg:#FFF8F4;--surface:#FFFFFF;--coral:#E07050;--coral-deep:#C24732;--ink:#2A1C18;--muted:#6A524C;--line:#F0D8D0;--step:#FCE8E0}*{box-sizing:border-box;margin:0;padding:0}html{font-size:16px;-webkit-text-size-adjust:100%}body{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}header{border-bottom:1px solid var(--line);padding:18px 0 14px}.inner{max-width:720px;margin:0 auto;padding:0 16px}.mark{font-weight:700;color:var(--coral-deep);letter-spacing:.06em;font-size:1.05rem}nav{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:10px}nav a{color:var(--muted);text-decoration:none;font-size:.92rem}nav a:hover{color:var(--coral-deep)}main{padding-bottom:40px}h1{font-size:1.8rem;line-height:1.28;margin:26px 0 10px}h2{font-size:1.32rem;color:var(--coral-deep);margin:34px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--line)}h3{font-size:1.06rem;margin:0 0 6px}p{margin-bottom:12px}.lead{color:var(--muted);font-size:1.04rem;margin-bottom:8px}.stack{display:flex;flex-direction:column;gap:10px;margin:14px 0 8px}.stack article{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}.steps{list-style:none;counter-reset:flow;margin:8px 0 18px}.steps li{counter-increment:flow;position:relative;background:var(--surface);border-left:4px solid var(--coral);border-radius:0 10px 10px 0;padding:16px 16px 16px 58px;margin-bottom:12px}.steps li::before{content:counter(flow);position:absolute;left:14px;top:16px;width:28px;height:28px;border-radius:50%;background:var(--coral);color:#fff;font-weight:700;font-size:.88rem;line-height:28px;text-align:center}.hint{background:var(--step);border-radius:8px;padding:12px 14px;color:var(--muted);font-size:.95rem;margin:8px 0 16px}details{background:var(--surface);border:1px solid var(--line);border-radius:8px;margin-bottom:10px;padding:2px 14px}summary{cursor:pointer;font-weight:600;padding:11px 0;color:var(--ink)}details p{color:var(--muted);padding-bottom:12px;margin:0}footer{border-top:1px solid var(--line);padding:18px 0 28px;color:var(--muted);font-size:.85rem;text-align:center}@media (max-width:480px){h1{font-size:1.52rem}.steps li{padding-left:52px}}</style><header><div class=\"inner\"><p class=\"mark\">44F网络</p><nav><a href=\"#intro\">简介</a><a href=\"#scenes\">场景</a><a href=\"#guide\">配置流程</a><a href=\"#plans\">套餐</a><a href=\"#clients\">客户端</a><a href=\"#faq\">问答</a></nav></div></header><main><div class=\"inner\"><h1>44F网络</h1><p class=\"lead\">以机场订阅连接常用客户端，完成梯子式网络加速。本页按配置流程说明如何选套餐、导入订阅并稳定使用。</p><section id=\"intro\"><h2>品牌简介</h2><p>44F网络面向需要跨境访问与日常加速的用户，提供可导入主流客户端的机场订阅。你在完成订购后获得订阅链接，自行在设备上更新节点并开启代理，而不是依赖单一封闭 App 账号。</p><p>内容围绕订阅获取、客户端安装与导入顺序展开，适合第一次接触机场 VPN 的读者按步骤操作。套餐数值与客户端入口由页面固定模块展示，正文不另行改写价格或编造下载地址。</p></section><section id=\"scenes\"><h2>使用场景</h2><p>当网页打不开、会议卡顿或资料站点延迟偏高时，把 44F网络 订阅导入客户端，再按延迟挑选节点，通常即可恢复可用通路。</p><div class=\"stack\"><article><h3>公开网页与资料库</h3><p>检索文档、开源仓库或公开课程时，用订阅通道降低超时与中断，适合长时间阅读与下载。</p></article><article><h3>沟通协作与远程桌面</h3><p>开会或连公司内网前先更新订阅、测延迟，再开启系统代理，减少中途掉线。</p></article><article><h3>影音与即时通讯</h3><p>在客户端中切换线路以改善加载。可播放范围以你所选套餐说明为准，本页不额外承诺解锁清单。</p></article></div></section><section id=\"guide\"><h2>配置流程</h2><p>请严格按顺序完成：先看清设备台数与流量，再复制订阅，最后才打开客户端导入。跳步最容易出现「能打开软件却没有节点」。</p><ol class=\"steps\"><li><h3>对照设备数选择套餐</h3><p>手机、电脑、平板会占用在线名额。先确认同时在线数量，再进入下方套餐区查看方案，价格与额度以模块显示为准。</p></li><li><h3>下单并复制订阅链接</h3><p>支付完成后到用户中心复制订阅 URL。链接相当于钥匙，不要发到群聊或截图外传。</p></li><li><h3>安装系统对应客户端</h3><p>Windows、macOS、Android、iOS 需使用支持订阅的客户端。请到下方客户端区按系统选择，并尽量从软件官方渠道安装。</p></li><li><h3>用 URL 导入并更新</h3><p>打开订阅管理，粘贴完整链接后点更新。若提示格式错误，检查是否少复制了 https 或末尾参数。</p></li><li><h3>选节点并打开系统代理</h3><p>优先选延迟较低的节点，开启 TUN 或系统代理。先访问普通网页确认通路，再用于会议或大文件。</p></li><li><h3>日常更新与排障</h3><p>连不上时先更新订阅、换节点、关闭冲突的加速软件。换设备时在套餐允许的台数内重新导入即可。</p></li></ol><p class=\"hint\">同一台电脑不要同时开多个代理内核。44F网络 只提供订阅与流程说明，安装包请走客户端自身渠道，避免来路不明的修改版。</p></section><section id=\"plans\"><h2>套餐方案</h2><p>下列方案用于匹配流量与设备规模，选购前请再核对在线台数。展示内容由系统注入，请勿在其他位置复制改写价格。</p>{{PLANS_HTML}}</section><section id=\"clients\"><h2>客户端下载</h2><p>导入 44F网络 订阅前，请先装好兼容 Clash / Surge / Shadowrocket 等协议的客户端。按操作系统选择，安装完成后再回到配置流程第四步。</p>{{CLIENTS_HTML}}</section><section id=\"faq\"><h2>常见问题</h2><details><summary>44F网络是什么？和常见 VPN 加速器有何不同？</summary><p>44F网络以机场订阅分发节点配置，你在第三方客户端里导入链接后使用。它强调可自选客户端与线路，而不是把账号锁死在某一个品牌 App 里。你仍需自行完成安装与导入。</p></details><details><summary>第一次使用应该按什么顺序配置？</summary><p>建议固定为：选套餐 → 复制订阅 → 安装客户端 → 导入并更新 → 选节点开启代理。先装软件再找订阅，或只复制链接却不更新，都容易连不上。</p></details><details><summary>可以在哪些客户端里使用订阅？</summary><p>凡支持通用订阅链接的客户端通常都可以导入，常见于桌面 Clash 系、macOS 上的 Surge，以及 iOS 上的 Shadowrocket 等。具体列表见本页客户端模块，请按系统挑选，不要混用过期的配置格式。</p></details><details><summary>订阅链接泄露了怎么办？</summary><p>立刻在用户中心重置或重新生成订阅，旧链接会失效。重置后所有已导入设备都要重新粘贴新地址并更新一次。平时不要把链接发到公开群或工单截图里。</p></details><details><summary>显示已连接但网页仍然打不开，如何排查？</summary><p>先确认系统代理或 TUN 已开启，再更新订阅并换一条节点。同时关闭系统自带 VPN 或其他加速器，避免路由冲突。若仅个别站点失败，可在客户端里改 DNS 或切换规则模式后再试。</p></details><details><summary>多台设备能一起在线吗？流量用完会怎样？</summary><p>同时在线台数与月流量以你购买的套餐说明为准，超出后可能被限制新连接或限速。流量将尽时先更新订阅查看用量，需要再升级或等待周期重置，不要反复删除重装客户端。</p></details><details><summary>本页能否当作官方安装包下载站？</summary><p>不能。本页说明 44F网络 的订阅与配置流程，客户端请从其各自官方渠道获取。不要相信来历不明的「一键包」或要求二次加群才能下载的链接。</p></details></section></div></main><footer><div class=\"inner\">44F网络 · 机场订阅与网络加速说明 · 仅使用页内锚点导航</div></footer>",
+          "hash": "3671ba6ecf5ddb396bafae298a0b9bc558f09e4218d997f1496c18297e2cb324",
+          "seo": {
+            "title": "44F网络官网 | VPN梯子网络加速与机场订阅客户端下载",
+            "keywords": "44F网络,44F网络官网,44F网络VPN,44F网络机场,机场订阅,梯子,网络加速,加速器,客户端下载,官网下载",
+            "description": "44F网络提供机场订阅与VPN梯子配置指引，按步骤说明套餐选择、客户端导入和网络加速连接，便于在官网完成订阅与客户端下载对照。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "nr38cmn4.cn",
+    "host": "b.nr38cmn4.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "nr38cmn4.cn",
+      "url": "https://nr38cmn4.cn/",
+      "label": "大机场(Big)",
+      "apex": "nr38cmn4.cn",
+      "kind": null,
+      "identity": "tkrqemkkn/page-7369bee2a9e470cb49e377aa"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "a2f6e3bcdaf0950875cbebedbed36b4f0d2729110a257c3495e0012d118b8f8d",
+    "sitemap.xml": "8e684a387ff9e5689dc4026b288cee1e87b84573220dfd1b1483575959990a28",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9cf33539ff9ac29eb4747283de0503c74fa63a50361f5d810957abeaf62b3bcf",
+    "robots.txt": "2282e6974e736fa6d8e048fb9d4e6ab7fd18c23e9aa9382a77e6695d26302388",
+    "4eb367289409aa9529c6d17ec02e0548.txt": "cb16e54eb99757b1c6643f1679c72beb1bf77042e6232fcb6ec873158895895f"
+  },
+  "revision": "b4959001c2cde8bbf9fecafe82eb5ccfa16949f190a39a5b8828cb8afd3c488c"
+}
